@@ -1,0 +1,36 @@
+body {
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+.card {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    line-height: 64px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: blue;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+}
+
+.card p {
+    margin: 3px 0;
+    color: grey;
+}

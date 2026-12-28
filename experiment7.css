@@ -1,0 +1,38 @@
+.container {
+    border: 2px solid black;
+    padding: 5px;
+    height: 180px;
+}
+
+.header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+span {
+    color: rgb(210, 7, 7);
+}
+
+.nav1 a {
+    display: inline-block;
+    background-color: rgb(174, 221, 237);
+    color: rgb(70, 70, 222);
+    padding: 10px 5px;
+    margin-right: 8px;
+    text-decoration: none;
+}
+
+.nav2 a {
+    display: inline-block;
+    background-color: rgb(23, 70, 23);
+    color: rgb(33, 193, 33);
+    padding: 10px 5px;
+    margin-right: 5px;
+    text-decoration: none;
+}
+
+.nav2 {
+    margin-top: 8px;
+}
